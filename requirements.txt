@@ -1,0 +1,6 @@
+gradio
+pdfplumber
+scikit-learn
+nltk
+spacy
+sentence-transformers
